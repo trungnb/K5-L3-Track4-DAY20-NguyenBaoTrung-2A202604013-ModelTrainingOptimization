@@ -1,0 +1,32 @@
+{
+ "metric": "macro_f1",
+ "split": "val",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "a": [
+  0.77419,
+  0.76042,
+  0.74887
+ ],
+ "b": [
+  0.75545,
+  0.73976,
+  0.7524
+ ],
+ "diff": [
+  -0.01874,
+  -0.02066,
+  0.00353
+ ],
+ "mean": -0.01196,
+ "min_max": [
+  -0.02066,
+  0.00353
+ ],
+ "ci95": null,
+ "p_signflip": 0.5,
+ "verdict": "not enough evidence either way: the interval crosses 0 (this is NOT 'the same')"
+}

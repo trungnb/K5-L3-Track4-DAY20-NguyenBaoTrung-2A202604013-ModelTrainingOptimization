@@ -1,0 +1,73 @@
+{
+ "run": "wsd_s0",
+ "weights": "runs/wsd_s0/weights/best.pt",
+ "split": "test",
+ "imgsz": 256,
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.226",
+  "device": "Tesla T4",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "git": "0c5320d-dirty"
+ },
+ "inputs": {
+  "weights_sha256": "095794f9dcadc478ec70c638acddd11d04118a569ece45bade7b7f4e8f37d13e",
+  "data_split_sha256": "ddd4c8a70e74f64e9283ab553643cf1261381af6e5f33e61effdd037b6c72511",
+  "threshold": 0.39,
+  "imgsz_override": null,
+  "device": "0",
+  "preview": false
+ },
+ "threshold": 0.39,
+ "macro_f1": 0.65313,
+ "recall_severe": 0.65116,
+ "precision_severe": 0.76712,
+ "f1_severe": 0.7044,
+ "recall_moderate": 0.40164,
+ "f1_moderate": 0.48276,
+ "acc": 0.6759,
+ "qwk": 0.67396,
+ "n_classes_seen": 3,
+ "n_samples": 361,
+ "confusion_matrix": [
+  [
+   139,
+   12,
+   2
+  ],
+  [
+   58,
+   49,
+   15
+  ],
+  [
+   10,
+   20,
+   56
+  ]
+ ],
+ "per_class": {
+  "0_low": {
+   "precision": 0.6715,
+   "recall": 0.9085,
+   "f1": 0.77222,
+   "support": 153
+  },
+  "1_moderate": {
+   "precision": 0.60494,
+   "recall": 0.40164,
+   "f1": 0.48276,
+   "support": 122
+  },
+  "2_severe": {
+   "precision": 0.76712,
+   "recall": 0.65116,
+   "f1": 0.7044,
+   "support": 86
+  }
+ },
+ "precision_severe_at_thr": 0.75641,
+ "recall_severe_at_thr": 0.68605,
+ "f1_severe_at_thr": 0.71951
+}

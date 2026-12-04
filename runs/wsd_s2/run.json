@@ -1,0 +1,31 @@
+{
+ "name": "wsd_s2",
+ "model": "yolo26n-cls.pt",
+ "schedule": "wsd",
+ "decay": 0.2,
+ "lpft": 0,
+ "args": {
+  "data": "data/denpar_cls",
+  "epochs": 30,
+  "imgsz": 256,
+  "batch": 32,
+  "optimizer": "AdamW",
+  "lr0": 0.001,
+  "flipud": 0.0,
+  "fliplr": 0.5,
+  "seed": 2,
+  "device": "0",
+  "plots": true
+ },
+ "data_sha256": null,
+ "data_splits_sha256": null,
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.226",
+  "device": "Tesla T4",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "git": "0c5320d-dirty"
+ },
+ "minutes": 7.25
+}
